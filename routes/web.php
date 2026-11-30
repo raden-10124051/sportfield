@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\UserController as AdminUserController;
 use App\Http\Controllers\Admin\DashboardController as AdminDashboardController;
 use App\Http\Controllers\Admin\FieldController as AdminFieldController;
 use App\Http\Controllers\Admin\OperationalScheduleController as AdminOperationalScheduleController;
@@ -55,6 +56,7 @@ Route::middleware(['auth', 'role:admin'])
 
         Route::resource('fields', AdminFieldController::class)->except(['show']);
         Route::resource('schedules', AdminOperationalScheduleController::class)->except(['show']);
+        Route::resource('users', AdminUserController::class)->except(['show']);
 
         Route::get('/reservations', [AdminReservationController::class, 'index'])->name('reservations.index');
         Route::get('/reservations/{reservation}', [AdminReservationController::class, 'show'])->name('reservations.show');

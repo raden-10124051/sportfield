@@ -59,6 +59,11 @@
                         </a>
                     </li>
                     <li class="nav-item">
+                        <a href="{{ route('admin.users.index') }}" class="nav-link {{ request()->routeIs('admin.users.*') ? 'active' : '' }}">
+                            <i class="bi bi-people me-2"></i>Manajemen Pengguna
+                        </a>
+                    </li>
+                    <li class="nav-item">
                         <a href="{{ route('admin.reservations.index') }}" class="nav-link {{ request()->routeIs('admin.reservations.*') ? 'active' : '' }}">
                             <i class="bi bi-calendar2-check me-2"></i>Reservasi
                         </a>
@@ -127,6 +132,11 @@
                 <li class="nav-item">
                     <a href="{{ route('admin.schedules.index') }}" class="nav-link {{ request()->routeIs('admin.schedules.*') ? 'active' : '' }}">
                         <i class="bi bi-clock-history me-2"></i>Jadwal Operasional
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="{{ route('admin.users.index') }}" class="nav-link {{ request()->routeIs('admin.users.*') ? 'active' : '' }}">
+                        <i class="bi bi-people me-2"></i>Manajemen Pengguna
                     </a>
                 </li>
                 <li class="nav-item">

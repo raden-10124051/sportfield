@@ -76,7 +76,7 @@
                         @endif
                         @if (auth()->user()->isAdmin())
                             <li class="nav-item">
-                                <a class="nav-link" href="{{ route('admin.dashboard') }}">
+                                <a class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active fw-semibold' : '' }}" href="{{ route('admin.dashboard') }}">
                                     <i class="bi bi-speedometer2 me-1"></i>Dashboard Admin
                                 </a>
                             </li>
